@@ -1,7 +1,5 @@
 # Pipelines System
 
-**PG29 Pipelines**
-
 ## About the Project
 
 This project is to make a simple pipeline system to address and solve a common problem.
